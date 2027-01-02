@@ -14,9 +14,9 @@
 | Bloc | Responsable | Périmètre technique | Périmètre rédactionnel |
 | :--- | :--- | :--- | :--- |
 | **Bloc 1 — Données & Orchestration** | **Youssef Hmamouch** | `config.py`, `preprocessing.py`, `01_exploration.ipynb`, `main.py`, pré-traitement anti-fuite, scénarios T0/T1/T2, figures 1–4 | Pages liminaires, Introduction générale, Chapitre Données |
-| **Bloc 2 — Modèles simples** | **Mohamed** | KNN, Naive Bayes, Arbre de décision, figures 5–6 | État de l'art, algorithmes KNN/NB/DT, références |
-| **Bloc 3 — Modèles avancés** | **Nada** | SVM, MLP, comparaison finale, matrices de confusion, figures 7–9 | Algorithmes SVM/MLP, méthodologie, résultats supervisés |
-| **Bloc 4 — Clustering** | **Zayd** | K-means, CAH, profils d'étudiants, figures 10–12 | Algorithmes clustering, résultats non supervisés, discussion, conclusion |
+| **Bloc 2 — Modèles simples** | **Mohamed Bouhadi** | KNN, Naive Bayes, Arbre de décision, figures 5–6 | État de l'art, algorithmes KNN/NB/DT, références |
+| **Bloc 3 — Modèles avancés** | **Nada Belokda** | SVM, MLP, comparaison finale, matrices de confusion, figures 7–9 | Algorithmes SVM/MLP, méthodologie, résultats supervisés |
+| **Bloc 4 — Clustering** | **Zayd Oulaarbi** | K-means, CAH, profils d'étudiants, figures 10–12 | Algorithmes clustering, résultats non supervisés, discussion, conclusion |
 
 ---
 
